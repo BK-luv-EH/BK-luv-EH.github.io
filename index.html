@@ -168,18 +168,25 @@
       <p class="bus-group-title">신부측</p>
       <div class="transport">
         <div class="transport-item">
-          <h3>출발 장소</h3>
-          <p id="busPlaceBride">○○역 ○번 출구 앞</p>
-          <button class="copy-btn small bus-copy" data-copy-target="busPlaceBride">장소 복사</button>
+          <h3>출발 장소 및 시간</h3>
+          <!-- 출발지마다 도시·시간·장소를 한 묶음으로. 복사할 때는 도시 이름을 붙여
+               지도 앱에 그대로 붙여넣어도 찾히게 합니다 (data-copy-value). -->
+          <ul class="bus-stops">
+            <li>
+              <p class="bus-stop-head"><span class="bus-stop-city">전주</span><span class="bus-stop-time">09:00</span></p>
+              <p id="busStopJeonju" data-copy-value="전주 월드컵경기장 사우나주차장">월드컵경기장 사우나주차장</p>
+              <button class="copy-btn small bus-copy" data-copy-target="busStopJeonju">장소 복사</button>
+            </li>
+            <li>
+              <p class="bus-stop-head"><span class="bus-stop-city">익산</span><span class="bus-stop-time">09:30</span></p>
+              <p id="busStopIksan" data-copy-value="익산 배산체육공원 테니스장 옆 주차장">배산체육공원 테니스장 옆 주차장</p>
+              <button class="copy-btn small bus-copy" data-copy-target="busStopIksan">장소 복사</button>
+            </li>
+          </ul>
         </div>
         <div class="transport-item">
-          <h3>출발 시간</h3>
-          <p>2027년 1월 16일 (토) 오전 ○시 ○분</p>
-          <p class="transport-note">출발 10분 전까지 도착해주세요.</p>
-        </div>
-        <div class="transport-item">
-          <h3>문의</h3>
-          <p><a class="bus-tel" href="tel:01000000000">○○○ 010-0000-0000</a></p>
+          <h3>기사님 연락처</h3>
+          <p><a class="bus-tel" href="tel:01036728853">서해관광 010-3672-8853</a></p>
         </div>
       </div>
     </div>

@@ -865,6 +865,30 @@ body {
   margin-top: 8px;
 }
 
+/* 출발지가 여러 곳일 때: 도시 · 시간을 한 줄로, 아래에 장소 */
+.bus-stops {
+  list-style: none;
+}
+
+.bus-stops li + li {
+  margin-top: 16px;
+}
+
+.bus-stop-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.bus-stop-city {
+  font-weight: 600;
+}
+
+.bus-stop-time {
+  font-variant-numeric: tabular-nums;
+  color: #7a6f5e;
+}
+
 .bus-copy {
   margin-top: 8px;
 }
