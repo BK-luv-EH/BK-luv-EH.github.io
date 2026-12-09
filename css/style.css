@@ -889,8 +889,18 @@ body {
   color: #7a6f5e;
 }
 
-.bus-copy {
-  margin-top: 8px;
+/* 제목과 안내 문구 사이의 버스 그림 */
+.bus-illust {
+  display: block;
+  width: 88px;
+  height: auto;
+  margin: 4px auto 20px;
+  color: #a8916e;
+}
+
+.bus-illust-heart {
+  fill: #e8a7b8;
+  stroke: none;
 }
 
 /* 누르면 바로 전화가 걸리는 연락처 */

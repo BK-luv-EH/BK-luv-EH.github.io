@@ -317,6 +317,15 @@ body {
   color: var(--s-ink-blue);
 }
 
+/* 버스는 겨울 하늘색, 하트는 내리는 눈송이와 같은 분홍 계열로 */
+.bus-illust {
+  color: var(--s-ink-blue);
+}
+
+.bus-illust-heart {
+  fill: #f2a9c1;
+}
+
 .guestbook-form input,
 .guestbook-form textarea,
 .gb-modal-box input {
