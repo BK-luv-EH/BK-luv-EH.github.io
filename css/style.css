@@ -844,6 +844,25 @@ body {
   font-size: 14px;
   color: #7a6f5e;
   line-height: 1.9;
+  /* 좁은 화면에서 줄이 넘치더라도 낱말 중간에서 끊기지 않게 합니다. */
+  word-break: keep-all;
+}
+
+/* 신랑측·신부측 묶음 */
+.bus-group {
+  margin-top: 36px;
+}
+
+.bus-group-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #5c5346;
+  text-align: left;
+  padding-bottom: 4px;
+}
+
+.bus-group .transport {
+  margin-top: 8px;
 }
 
 .bus-copy {

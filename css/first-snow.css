@@ -309,6 +309,10 @@ body {
   color: var(--s-ink-blue);
 }
 
+.bus-group-title {
+  color: var(--s-text);
+}
+
 .guestbook-form input,
 .guestbook-form textarea,
 .gb-modal-box input {
