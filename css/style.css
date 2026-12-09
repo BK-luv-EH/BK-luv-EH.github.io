@@ -865,7 +865,11 @@ body {
   margin-top: 8px;
 }
 
-/* 출발지가 여러 곳일 때: 도시 · 시간을 한 줄로, 아래에 장소 */
+/* 출발지가 여러 곳일 때: 날짜 한 번, 그 아래 도시 · 시간을 한 줄로, 그 아래 장소 */
+.bus-date {
+  margin-bottom: 12px;
+}
+
 .bus-stops {
   list-style: none;
 }
