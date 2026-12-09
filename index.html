@@ -138,6 +138,72 @@
     </div>
   </section>
 
+  <!-- 전세버스 안내 -->
+  <!-- ○ 표시는 아직 받지 못한 정보입니다. 채우기 전에는 main에 넣지 않습니다. -->
+  <section class="section bus-section">
+    <p class="section-label ko">전세버스 안내</p>
+    <!-- 선 그림 버스. 색은 CSS의 color를 따라갑니다 (currentColor). -->
+    <svg class="bus-illust" viewBox="0 0 96 60" fill="none" stroke="currentColor" stroke-width="1.6"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 44V16a6 6 0 0 1 6-6h62a10 10 0 0 1 10 10v24a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2z" />
+      <rect x="14" y="16" width="12" height="10" rx="1.5" />
+      <rect x="30" y="16" width="12" height="10" rx="1.5" />
+      <rect x="46" y="16" width="12" height="10" rx="1.5" />
+      <rect x="62" y="16" width="9" height="22" rx="1.5" />
+      <path d="M75 16h4a5 5 0 0 1 5 5v5h-9z" />
+      <path d="M8 32h50" />
+      <path d="M83 39h2" />
+      <path class="bus-illust-heart" d="M38 41.5c-2.8-2-4.2-3.3-4.2-4.8a2 2 0 0 1 4.2-.8 2 2 0 0 1 4.2.8c0 1.5-1.4 2.8-4.2 4.8z" />
+      <circle cx="24" cy="46" r="5" fill="currentColor" />
+      <circle cx="70" cy="46" r="5" fill="currentColor" />
+      <path d="M4 55h88" stroke-dasharray="2 5" opacity="0.45" />
+    </svg>
+    <p class="bus-desc">
+      귀한 걸음 해주셔서 진심으로 감사합니다.<br />
+      먼 길 오시는 하객분들의 편안한 이동을 위해<br />
+      전세버스를 준비했습니다.
+    </p>
+
+    <div class="bus-group">
+      <p class="bus-group-title">신랑측</p>
+      <div class="transport">
+        <div class="transport-item">
+          <h3>출발 장소</h3>
+          <p>○○역 ○번 출구 앞</p>
+        </div>
+        <div class="transport-item">
+          <h3>출발 시간</h3>
+          <p>2027년 1월 16일 (토) 오전 ○시 ○분</p>
+          <p class="transport-note">출발 10분 전까지 도착해주세요.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bus-group">
+      <p class="bus-group-title">신부측</p>
+      <div class="transport">
+        <div class="transport-item">
+          <h3>출발 장소 및 시간</h3>
+          <!-- 출발지마다 도시·시간·장소를 한 묶음으로 -->
+          <ul class="bus-stops">
+            <li>
+              <p class="bus-stop-head"><span class="bus-stop-city">전주</span><span class="bus-stop-time">09:00</span></p>
+              <p>월드컵경기장 사우나주차장</p>
+            </li>
+            <li>
+              <p class="bus-stop-head"><span class="bus-stop-city">익산</span><span class="bus-stop-time">09:30</span></p>
+              <p>배산체육공원 테니스장 옆 주차장</p>
+            </li>
+          </ul>
+        </div>
+        <div class="transport-item">
+          <h3>기사님 연락처</h3>
+          <p><a class="bus-tel" href="tel:01036728853">서해관광 010-3672-8853</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 마음 전하실 곳 -->
   <section class="section account-section">
     <p class="section-label ko">마음 전하실 곳</p>

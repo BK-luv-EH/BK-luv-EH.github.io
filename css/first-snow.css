@@ -300,8 +300,30 @@ body {
 /* ---------- 방명록 ---------- */
 
 .guestbook-desc,
-.share-desc {
+.share-desc,
+.bus-desc {
   color: var(--s-muted);
+}
+
+.bus-tel {
+  color: var(--s-ink-blue);
+}
+
+.bus-group-title {
+  color: var(--s-text);
+}
+
+.bus-stop-time {
+  color: var(--s-ink-blue);
+}
+
+/* 버스는 겨울 하늘색, 하트는 내리는 눈송이와 같은 분홍 계열로 */
+.bus-illust {
+  color: var(--s-ink-blue);
+}
+
+.bus-illust-heart {
+  fill: #f2a9c1;
 }
 
 .guestbook-form input,

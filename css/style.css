@@ -839,6 +839,77 @@ body {
   cursor: default;
 }
 
+/* 전세버스 안내 — 항목은 오시는 길의 .transport 모양을 그대로 씁니다. */
+.bus-desc {
+  font-size: 14px;
+  color: #7a6f5e;
+  line-height: 1.9;
+  /* 좁은 화면에서 줄이 넘치더라도 낱말 중간에서 끊기지 않게 합니다. */
+  word-break: keep-all;
+}
+
+/* 신랑측·신부측 묶음 */
+.bus-group {
+  margin-top: 36px;
+}
+
+.bus-group-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #5c5346;
+  text-align: left;
+  padding-bottom: 4px;
+}
+
+.bus-group .transport {
+  margin-top: 8px;
+}
+
+/* 출발지가 여러 곳일 때: 도시 · 시간을 한 줄로, 아래에 장소 */
+.bus-stops {
+  list-style: none;
+}
+
+.bus-stops li + li {
+  margin-top: 16px;
+}
+
+.bus-stop-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.bus-stop-city {
+  font-weight: 600;
+}
+
+.bus-stop-time {
+  font-variant-numeric: tabular-nums;
+  color: #7a6f5e;
+}
+
+/* 제목과 안내 문구 사이의 버스 그림 */
+.bus-illust {
+  display: block;
+  width: 88px;
+  height: auto;
+  margin: 4px auto 20px;
+  color: #a8916e;
+}
+
+.bus-illust-heart {
+  fill: #e8a7b8;
+  stroke: none;
+}
+
+/* 누르면 바로 전화가 걸리는 연락처 */
+.bus-tel {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
 /* 공유 */
 .share-desc {
   font-size: 14px;
