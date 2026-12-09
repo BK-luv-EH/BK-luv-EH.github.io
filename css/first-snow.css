@@ -300,8 +300,13 @@ body {
 /* ---------- 방명록 ---------- */
 
 .guestbook-desc,
-.share-desc {
+.share-desc,
+.bus-desc {
   color: var(--s-muted);
+}
+
+.bus-tel {
+  color: var(--s-ink-blue);
 }
 
 .guestbook-form input,
