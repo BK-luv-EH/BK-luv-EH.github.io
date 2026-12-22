@@ -168,15 +168,16 @@ body {
   color: var(--s-ink-blue);
 }
 
-.family-info p {
-  color: var(--s-muted);
-}
-
-.family-info .role {
+.couple-role,
+.family-title {
   color: var(--s-ink-blue);
 }
 
-.family-info strong {
+.family-rows {
+  color: var(--s-muted);
+}
+
+.family-rows strong {
   color: var(--s-text);
 }
 
