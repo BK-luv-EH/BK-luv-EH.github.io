@@ -285,7 +285,9 @@ body {
 
 /* 캘린더 */
 .calendar-date {
-  font-size: 18px;
+  /* 좁은 화면에서 "20분"이 다음 줄로 끊기지 않게 폭에 맞춰 줄입니다. */
+  font-size: min(18px, 4.7vw);
+  word-break: keep-all;
   font-weight: 400;
   margin-bottom: 32px;
 }
